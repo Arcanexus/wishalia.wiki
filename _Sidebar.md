@@ -1,0 +1,17 @@
+**[Home](Home)**
+
+**Getting started**
+
+- [Quick start](Quick-start)
+- [Installation](Installation)
+
+**Reference**
+
+- [Configuration](Configuration)
+- [Chart values](Chart-values)
+- [Security](Security)
+
+**Inside wishlist**
+
+- [Architecture](Architecture)
+- [Development](Development)
