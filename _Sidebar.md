@@ -8,6 +8,7 @@
 **Reference**
 
 - [Configuration](Configuration)
+- [Authentication](Authentication)
 - [Chart values](Chart-values)
 - [Monitoring](Monitoring)
 - [Security](Security)
