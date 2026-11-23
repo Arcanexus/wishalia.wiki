@@ -14,4 +14,5 @@
 **Inside wishlist**
 
 - [Architecture](Architecture)
+- [Data model](Data-model)
 - [Development](Development)

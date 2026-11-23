@@ -10,11 +10,12 @@ list never sees who gave what, until they choose to lift the secret after the ev
 | Deploy it on Kubernetes         | [Installation](Installation)                                    |
 | Set a variable or a chart value | [Configuration](Configuration), [Chart values](Chart-values) |
 | Understand the security model   | [Security](Security)                                            |
-| Understand how it is built      | [Architecture](Architecture)                                    |
+| Understand how it is built      | [Architecture](Architecture), [Data model](Data-model)       |
 | Contribute                      | [Development](Development)                                      |
 
-The project is at its foundation stage: the four components start, answer their health probes and
-ship as images and a Helm chart. The data model, the API and the screens come next.
+The project is at its foundation stage: the four components ship as images and a Helm chart, and the
+data model and the business rules (funding, anti-spoil) are in place. The API and the screens come
+next.
 
 ---
 
