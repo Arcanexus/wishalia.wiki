@@ -5,6 +5,10 @@
 - [Quick start](Quick-start)
 - [Installation](Installation)
 
+**Using Wishalia**
+
+- [Management app](Management-app)
+
 **Reference**
 
 - [Configuration](Configuration)

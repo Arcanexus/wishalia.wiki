@@ -8,6 +8,7 @@ list never sees who gave what, until they choose to lift the secret after the ev
 | I want to                       | Read                                                               |
 | ------------------------------- | ------------------------------------------------------------------ |
 | Run it on my machine            | [Quick start](Quick-start)                                      |
+| Find my way in the app          | [Management app](Management-app)                                |
 | Deploy it on Kubernetes         | [Installation](Installation)                                    |
 | Set a variable or a chart value | [Configuration](Configuration), [Chart values](Chart-values) |
 | Understand the security model   | [Security](Security)                                            |
@@ -15,9 +16,10 @@ list never sees who gave what, until they choose to lift the secret after the ev
 | Use the logo or the colours     | [Branding](Branding)                                            |
 | Contribute                      | [Development](Development)                                      |
 
-The project is at its foundation stage: the four components ship as images and a Helm chart, and the
-data model and the business rules (funding, anti-spoil) are in place. The API and the screens come
-next.
+The project is under way: the four components ship as images and a Helm chart, the APIs (management,
+public view, REST v1) and the business rules (funding, anti-spoil) are in place, and the management
+app has its first screens: signing in, the lists and the quick add. Events, sharing and the guests'
+screens come next.
 
 ---
 
