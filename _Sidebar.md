@@ -12,8 +12,9 @@
 - [Chart values](Chart-values)
 - [Monitoring](Monitoring)
 - [Security](Security)
+- [Branding](Branding)
 
-**Inside wishlist**
+**Inside Wishalia**
 
 - [Architecture](Architecture)
 - [Data model](Data-model)
