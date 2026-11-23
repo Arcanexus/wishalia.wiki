@@ -9,6 +9,7 @@
 
 - [Configuration](Configuration)
 - [Chart values](Chart-values)
+- [Monitoring](Monitoring)
 - [Security](Security)
 
 **Inside wishlist**
