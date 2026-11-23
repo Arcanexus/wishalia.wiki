@@ -39,4 +39,4 @@ The documentation in `docs/` is published to the wiki on every merge to `main`.
 
 ---
 
-_This page is generated from [docs/development.md](https://github.com/Arcanexus/wishlist/blob/main/docs/development.md): edit it there._
+_This page is generated from [docs/development.md](https://github.com/Arcanexus/wishalia/blob/main/docs/development.md): edit it there._

@@ -94,4 +94,4 @@ logo's height.
 
 ---
 
-_This page is generated from [docs/branding.md](https://github.com/Arcanexus/wishlist/blob/main/docs/branding.md): edit it there._
+_This page is generated from [docs/branding.md](https://github.com/Arcanexus/wishalia/blob/main/docs/branding.md): edit it there._

@@ -49,4 +49,4 @@ contribution data. `/manage` and `/public` stay internal.
 
 ---
 
-_This page is generated from [docs/architecture.md](https://github.com/Arcanexus/wishlist/blob/main/docs/architecture.md): edit it there._
+_This page is generated from [docs/architecture.md](https://github.com/Arcanexus/wishalia/blob/main/docs/architecture.md): edit it there._

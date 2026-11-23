@@ -21,4 +21,4 @@ next.
 
 ---
 
-_This page is generated from [docs/README.md](https://github.com/Arcanexus/wishlist/blob/main/docs/README.md): edit it there._
+_This page is generated from [docs/README.md](https://github.com/Arcanexus/wishalia/blob/main/docs/README.md): edit it there._

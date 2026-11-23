@@ -66,4 +66,4 @@ development they are printed in the API log.
 
 ---
 
-_This page is generated from [docs/authentication.md](https://github.com/Arcanexus/wishlist/blob/main/docs/authentication.md): edit it there._
+_This page is generated from [docs/authentication.md](https://github.com/Arcanexus/wishalia/blob/main/docs/authentication.md): edit it there._

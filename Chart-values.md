@@ -1,4 +1,4 @@
-The defaults are in [values.yaml](https://github.com/Arcanexus/wishlist/blob/main/charts/wishalia/values.yaml).
+The defaults are in [values.yaml](https://github.com/Arcanexus/wishalia/blob/main/charts/wishalia/values.yaml).
 
 | Value                                                                    | Default                                       | Description                                                                                                                                                                          |
 | ------------------------------------------------------------------------ | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -23,4 +23,4 @@ The defaults are in [values.yaml](https://github.com/Arcanexus/wishlist/blob/mai
 
 ---
 
-_This page is generated from [docs/chart-values.md](https://github.com/Arcanexus/wishlist/blob/main/docs/chart-values.md): edit it there._
+_This page is generated from [docs/chart-values.md](https://github.com/Arcanexus/wishalia/blob/main/docs/chart-values.md): edit it there._

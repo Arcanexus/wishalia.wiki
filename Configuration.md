@@ -32,4 +32,4 @@ The API refuses to start when a variable is invalid, and lists every problem at 
 
 ---
 
-_This page is generated from [docs/configuration.md](https://github.com/Arcanexus/wishlist/blob/main/docs/configuration.md): edit it there._
+_This page is generated from [docs/configuration.md](https://github.com/Arcanexus/wishalia/blob/main/docs/configuration.md): edit it there._

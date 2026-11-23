@@ -63,4 +63,4 @@ wishalia_build_info
 
 ---
 
-_This page is generated from [docs/monitoring.md](https://github.com/Arcanexus/wishlist/blob/main/docs/monitoring.md): edit it there._
+_This page is generated from [docs/monitoring.md](https://github.com/Arcanexus/wishalia/blob/main/docs/monitoring.md): edit it there._

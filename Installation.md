@@ -61,4 +61,4 @@ Every value is described in [Chart values](Chart-values).
 
 ---
 
-_This page is generated from [docs/installation.md](https://github.com/Arcanexus/wishlist/blob/main/docs/installation.md): edit it there._
+_This page is generated from [docs/installation.md](https://github.com/Arcanexus/wishalia/blob/main/docs/installation.md): edit it there._

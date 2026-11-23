@@ -30,4 +30,4 @@ To deploy on a cluster, see [Installation](Installation).
 
 ---
 
-_This page is generated from [docs/quick-start.md](https://github.com/Arcanexus/wishlist/blob/main/docs/quick-start.md): edit it there._
+_This page is generated from [docs/quick-start.md](https://github.com/Arcanexus/wishalia/blob/main/docs/quick-start.md): edit it there._
