@@ -1,7 +1,7 @@
 The routes of `/manage/*`, which the management app calls server side. The API is internal: these
 routes are not reachable from the internet (see [Architecture](Architecture)). The routes of the
-share links are in [Public view API](Public-view-API). The public REST API v1, with personal access
-tokens, comes later.
+share links are in [Public view API](Public-view-API). The [REST API v1](REST-API), for scripts, serves
+the same routes with personal access tokens.
 
 Every route needs a session (see [Authentication](Authentication)) and answers `401` without
 one. Everything belongs to an owner: a list, an item or an event of someone else answers `404`,
