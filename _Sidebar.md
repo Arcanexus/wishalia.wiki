@@ -10,6 +10,7 @@
 - [Configuration](Configuration)
 - [Authentication](Authentication)
 - [Management API](Management-API)
+- [Public view API](Public-view-API)
 - [Chart values](Chart-values)
 - [Monitoring](Monitoring)
 - [Security](Security)
