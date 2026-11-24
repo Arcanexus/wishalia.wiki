@@ -9,6 +9,7 @@
 
 - [Management app](Management-app)
 - [Public view](Public-view)
+- [Enrichment](Enrichment)
 
 **Reference**
 
