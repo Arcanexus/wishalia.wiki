@@ -8,6 +8,7 @@
 **Using Wishalia**
 
 - [Management app](Management-app)
+- [Install the app](Install-the-app)
 - [Public view](Public-view)
 - [Enrichment](Enrichment)
 - [Images](Images)

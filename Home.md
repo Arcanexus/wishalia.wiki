@@ -9,6 +9,7 @@ list never sees who gave what, until they choose to lift the secret after the ev
 | ------------------------------- | ------------------------------------------------------------------ |
 | Run it on my machine            | [Quick start](Quick-start)                                      |
 | Find my way in the app          | [Management app](Management-app)                                |
+| Install it on my phone          | [Install the app](Install-the-app)                                  |
 | See what my family sees         | [Public view](Public-view)                                      |
 | Deploy it on Kubernetes         | [Installation](Installation)                                    |
 | Set a variable or a chart value | [Configuration](Configuration), [Chart values](Chart-values) |
@@ -20,7 +21,7 @@ list never sees who gave what, until they choose to lift the secret after the ev
 The project is under way: the four components ship as images and a Helm chart, the APIs (management,
 public view, REST v1) and the business rules (funding, anti-spoil) are in place, and the management
 app has its first screens: signing in, the lists, the quick add, editing items, the events, sharing and the
-settings, with passkeys. The public view shows a shared list or event to the family, who reserve,
+settings, with passkeys. It installs on a phone, and the share menu adds a wish. The public view shows a shared list or event to the family, who reserve,
 chip in and withdraw from it.
 
 ---
