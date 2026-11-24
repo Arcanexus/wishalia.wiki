@@ -8,6 +8,7 @@
 **Using Wishalia**
 
 - [Management app](Management-app)
+- [Public view](Public-view)
 
 **Reference**
 
