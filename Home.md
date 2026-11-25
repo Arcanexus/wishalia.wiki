@@ -17,13 +17,14 @@ list never sees who gave what, until they choose to lift the secret after the ev
 | Understand the security model   | [Security](Security)                                            |
 | Understand how it is built      | [Architecture](Architecture), [Data model](Data-model)       |
 | Use the logo or the colours     | [Branding](Branding)                                            |
+| Change or add a language        | [Languages](Languages)                                               |
 | Contribute                      | [Development](Development)                                      |
 
 The project is under way: the four components ship as images and a Helm chart, the APIs (management,
 public view, REST v1) and the business rules (funding, anti-spoil) are in place, and the management
 app has its first screens: signing in, the lists, the quick add, editing items, the events, sharing and the
 settings, with passkeys, and imports lists from Wishlistr, a CSV or JSON file or pasted text. It installs on a phone, and the share menu adds a wish. The public view shows a shared list or event to the family, who reserve,
-chip in and withdraw from it.
+chip in and withdraw from it. Everything speaks French and English, in the reader's language.
 
 ---
 

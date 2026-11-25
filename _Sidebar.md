@@ -25,6 +25,7 @@
 - [Monitoring](Monitoring)
 - [Security](Security)
 - [Branding](Branding)
+- [Languages](Languages)
 
 **Inside Wishalia**
 
