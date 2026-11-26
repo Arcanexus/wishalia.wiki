@@ -7,6 +7,8 @@
 
 **Using Wishalia**
 
+- [User guide](User-guide)
+- [Guide utilisateur](Guide-utilisateur)
 - [Management app](Management-app)
 - [Install the app](Install-the-app)
 - [Public view](Public-view)
