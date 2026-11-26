@@ -11,6 +11,7 @@
 - [Install the app](Install-the-app)
 - [Public view](Public-view)
 - [Enrichment](Enrichment)
+- [Live updates](Live-updates)
 - [Images](Images)
 - [Import](Import)
 
