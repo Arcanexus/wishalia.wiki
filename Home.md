@@ -12,6 +12,7 @@ list never sees who gave what, until they choose to lift the secret after the ev
 | Install it on my phone          | [Install the app](Install-the-app)                                  |
 | Bring my lists from elsewhere   | [Importing a list](Import)                                      |
 | Give a list an icon or an image | [Pictures of the lists](List-pictures)                          |
+| Group the volumes of a series   | [Series](Series)                                                |
 | See what my family sees         | [Public view](Public-view)                                      |
 | Deploy it on Kubernetes         | [Installation](Installation)                                    |
 | Set a variable or a chart value | [Configuration](Configuration), [Chart values](Chart-values) |

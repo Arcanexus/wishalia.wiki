@@ -15,6 +15,7 @@
 - [Images](Images)
 - [List pictures](List-pictures)
 - [Import](Import)
+- [Series](Series)
 - [Archive and delete](Archive-and-delete)
 
 **Reference**
