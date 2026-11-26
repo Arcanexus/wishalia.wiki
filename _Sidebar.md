@@ -14,6 +14,7 @@
 - [Live updates](Live-updates)
 - [Images](Images)
 - [Import](Import)
+- [Archive and delete](Archive-and-delete)
 
 **Reference**
 
