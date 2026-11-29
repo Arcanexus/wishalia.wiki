@@ -12,6 +12,7 @@
 - [Management app](Management-app)
 - [Install the app](Install-the-app)
 - [Public view](Public-view)
+- [Easy to type addresses](Easy-to-type-addresses)
 - [Enrichment](Enrichment)
 - [Live updates](Live-updates)
 - [Images](Images)
