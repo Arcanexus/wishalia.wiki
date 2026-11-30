@@ -19,6 +19,7 @@
 - [List pictures](List-pictures)
 - [Import](Import)
 - [Series](Series)
+- [Events](Events)
 - [Archive and delete](Archive-and-delete)
 - [Move and copy](Move-and-copy)
 
