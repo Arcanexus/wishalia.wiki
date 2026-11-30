@@ -20,6 +20,7 @@
 - [Import](Import)
 - [Series](Series)
 - [Archive and delete](Archive-and-delete)
+- [Move and copy](Move-and-copy)
 
 **Reference**
 

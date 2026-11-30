@@ -21,6 +21,10 @@ the funding **out of the page** until they say « Je ne suis pas Léa » (see
 [Public view](Public-view#a-visitor-nobody-knows)). The functions are
 `resolveViewer`, `canSeeContributions` and `canSeeHistoryEntry`; the history visibilities are in
 [Data model](Data-model).
+A gift made without an event keeps the secret of the list it was made on, wherever its wish is
+moved: moving a wish to a list whose secret is lifted shows nothing more
+([Moving and copying](Move-and-copy)). Moving and copying are always allowed, with the same answer,
+whatever was given.
 It also closes the indirect leaks: page titles and link previews never reflect the state of a list,
 the owner gets no notification of a contribution, and no Prometheus metric describes contributions
 (see [Monitoring](Monitoring)).

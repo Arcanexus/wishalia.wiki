@@ -13,6 +13,7 @@ list never sees who gave what, until they choose to lift the secret after the ev
 | Bring my lists from elsewhere   | [Importing a list](Import)                                      |
 | Give a list an icon or an image | [Pictures of the lists](List-pictures)                          |
 | Group the volumes of a series   | [Series](Series)                                                |
+| Move a wish to another list     | [Moving and copying](Move-and-copy)                                 |
 | See what my family sees         | [Public view](Public-view)                                      |
 | Deploy it on Kubernetes         | [Installation](Installation)                                    |
 | Set a variable or a chart value | [Configuration](Configuration), [Chart values](Chart-values) |
