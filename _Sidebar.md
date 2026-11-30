@@ -22,6 +22,7 @@
 - [Events](Events)
 - [Archive and delete](Archive-and-delete)
 - [Move and copy](Move-and-copy)
+- [My participations](My-participations)
 
 **Reference**
 
